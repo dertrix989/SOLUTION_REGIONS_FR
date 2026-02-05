@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="API_REGIONS_FRANCE/API_REGIONS_FRANCE.csproj" />
+  <Project Path="LIB_BDD_REGIONS/LIB_BDD_REGIONS.csproj" />
+  <Project Path="TEST_LIB/TEST_LIB.csproj" />
+</Solution>

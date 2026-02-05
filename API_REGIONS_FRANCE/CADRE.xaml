@@ -1,0 +1,32 @@
+﻿<Window x:Class="API_REGIONS_FRANCE.CADRE"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:API_REGIONS_FRANCE"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <ListBox Grid.Column="0" d:ItemsSource="{d:SampleData ItemCount=5}"
+                 x:Name="Lbx_Regions" SelectionChanged="Lbx_Regions_SelectionChanged"
+                 />
+        <ListBox Grid.Column="1" d:ItemsSource="{d:SampleData ItemCount=5}"
+                 x:Name="Lbx_Dpts" SelectionChanged="Lbx_Dpts_SelectionChanged"
+                 />
+        <ListBox Grid.Column="2" d:ItemsSource="{d:SampleData ItemCount=5}"
+                 x:Name="Lbx_Villes"
+                 />
+
+
+    </Grid>
+</Window>

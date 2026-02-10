@@ -19,13 +19,54 @@
         </Grid.ColumnDefinitions>
         <ListBox Grid.Column="0" d:ItemsSource="{d:SampleData ItemCount=5}"
                  x:Name="Lbx_Regions" SelectionChanged="Lbx_Regions_SelectionChanged"
-                 />
+                 BorderBrush="Purple" BorderThickness="5" Margin="3"
+                 TextElement.Foreground="WhiteSmoke"
+                 TextElement.FontFamily="Arial"
+>
+            <ListBox.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="#FFCA0AD4" Offset="1"/>
+                </LinearGradientBrush>
+            </ListBox.Background>
+        </ListBox>
         <ListBox Grid.Column="1" d:ItemsSource="{d:SampleData ItemCount=5}"
                  x:Name="Lbx_Dpts" SelectionChanged="Lbx_Dpts_SelectionChanged"
-                 />
+                 BorderBrush="Purple" BorderThickness="5" Margin="3"
+                 TextElement.Foreground="WhiteSmoke"
+                 TextElement.FontFamily="Arial"
+>
+
+            <ListBox.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="#FFCA0AD4" Offset="1"/>
+                </LinearGradientBrush>
+            </ListBox.Background>
+        </ListBox>
         <ListBox Grid.Column="2" d:ItemsSource="{d:SampleData ItemCount=5}"
-                 x:Name="Lbx_Villes"
-                 />
+                 x:Name="Lbx_Villes" SelectionChanged="Lbx_Villes_SelectionChanged"
+                 BorderBrush="Purple" BorderThickness="5" Margin="3"
+                 TextElement.Foreground="WhiteSmoke"
+                 TextElement.FontFamily="Arial"
+
+                 >
+            <ListBox.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="#FFCA0AD4" Offset="1"/>
+                </LinearGradientBrush>
+            </ListBox.Background>
+        </ListBox>
+        <Label Grid.Column="2" Content="insee code :" HorizontalAlignment="Left" Margin="10,10,0,0" Grid.Row="1" VerticalAlignment="Top" RenderTransformOrigin="0.575,0.459" Width="74"/>
+        <TextBox Grid.Column="2" HorizontalAlignment="Left" Margin="89,14,0,0" Grid.Row="1" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120" x:Name="tbx_insee"/>
+        <Label Grid.Column="2" Content="zip code :" HorizontalAlignment="Left" Margin="10,37,0,0" Grid.Row="1" VerticalAlignment="Top" Width="74"/>
+        <TextBox Grid.Column="2" HorizontalAlignment="Left" Margin="89,41,0,0" Grid.Row="1" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120" x:Name="tbx_zîp_code"/>
+        <Label Grid.Column="2" Content="gps_lat : " HorizontalAlignment="Left" Margin="10,64,0,0" Grid.Row="1" VerticalAlignment="Top" RenderTransformOrigin="0.62,0.531"/>
+        <TextBox Grid.Column="2" HorizontalAlignment="Left" Margin="89,68,0,0" Grid.Row="1" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120" x:Name="tbx_gps_last"/>
+        <Label Grid.Column="2" Content="gps_lng :" HorizontalAlignment="Left" Margin="10,90,0,0" Grid.Row="1" VerticalAlignment="Top"/>
+        <TextBox Grid.Column="2" HorizontalAlignment="Left" Margin="89,95,0,0" Grid.Row="1" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120" x:Name="tbx_gps_lng"/>
+        
 
 
     </Grid>

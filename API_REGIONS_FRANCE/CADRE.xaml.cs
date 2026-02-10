@@ -62,5 +62,18 @@ namespace API_REGIONS_FRANCE
 
             }
         }
+
+        private void Lbx_Villes_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            VILLE Ville_selectionne = (VILLE)Lbx_Villes.SelectedItem;
+
+            if  (Lbx_Villes.SelectedItem != null)
+            {
+                tbx_gps_last.Text = Ville_selectionne.gps_lat.ToString();
+                tbx_gps_lng.Text = Ville_selectionne.gps_lng.ToString();
+                tbx_insee.Text = Ville_selectionne.insee_code;
+                tbx_zîp_code.Text = Ville_selectionne.zip_code;
+            }
+        }
     }
 }
